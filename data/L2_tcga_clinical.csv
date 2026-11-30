@@ -1,0 +1,139 @@
+patient_id,label,site,ajcc_pathologic_stage,stage_group
+TCGA-CA-6718,Right,Ascending colon,Stage IIA,I-II
+TCGA-AA-3561,Right,Ascending colon,Stage IIA,I-II
+TCGA-AA-3684,Right,Cecum,Stage IV,III-IV
+TCGA-AZ-6598,Right,Ascending colon,Stage II,I-II
+TCGA-AD-6901,Right,Cecum,"",
+TCGA-AZ-4616,Right,Cecum,Stage IV,III-IV
+TCGA-D5-6930,Right,Ascending colon,Stage IIA,I-II
+TCGA-DM-A288,Right,Cecum,Stage IIIC,III-IV
+TCGA-CM-4747,Right,Cecum,Stage IVA,III-IV
+TCGA-AA-3514,Right,Ascending colon,Stage I,I-II
+TCGA-AA-3681,Right,Cecum,Stage III,III-IV
+TCGA-AA-3861,Right,Cecum,Stage IIA,I-II
+TCGA-AY-4070,Right,Cecum,Stage IIIC,III-IV
+TCGA-AD-6890,Right,Ascending colon,"",
+TCGA-CM-6169,Right,Cecum,Stage IIA,I-II
+TCGA-AA-A029,Right,Cecum,Stage II,I-II
+TCGA-AD-6964,Right,Cecum,"",
+TCGA-AZ-5407,Right,Cecum,Stage I,I-II
+TCGA-AZ-6600,Right,Hepatic flexure of colon,Stage IV,III-IV
+TCGA-CM-5860,Right,Ascending colon,Stage IIA,I-II
+TCGA-F4-6703,Right,Ascending colon,Stage IIA,I-II
+TCGA-CM-6168,Right,Ascending colon,Stage IIA,I-II
+TCGA-CK-5913,Right,Cecum,Stage IIA,I-II
+TCGA-AA-3530,Right,Cecum,Stage I,I-II
+TCGA-AY-6197,Right,Cecum,Stage IIA,I-II
+TCGA-A6-3808,Right,Cecum,Stage IIA,I-II
+TCGA-AA-3845,Right,Ascending colon,Stage IIA,I-II
+TCGA-AA-3715,Right,Ascending colon,Stage II,I-II
+TCGA-AA-3534,Right,Ascending colon,Stage IIA,I-II
+TCGA-G4-6295,Right,Cecum,Stage II,I-II
+TCGA-5M-AAT4,Right,Ascending colon,Stage IV,III-IV
+TCGA-AA-3675,Right,Hepatic flexure of colon,Stage II,I-II
+TCGA-AA-3869,Right,Cecum,Stage IV,III-IV
+TCGA-AY-6196,Right,Cecum,Stage IIIC,III-IV
+TCGA-A6-2681,Right,Cecum,Stage IIA,I-II
+TCGA-AA-3941,Right,Ascending colon,Stage IVA,III-IV
+TCGA-DM-A280,Right,Ascending colon,Stage IIA,I-II
+TCGA-AZ-4323,Right,Cecum,Stage IV,III-IV
+TCGA-NH-A50V,Right,Cecum,Stage IIIB,III-IV
+TCGA-AA-A02R,Right,Cecum,Stage IIA,I-II
+TCGA-AA-3966,Right,Hepatic flexure of colon,Stage IIA,I-II
+TCGA-D5-5539,Right,Ascending colon,Stage IIIA,III-IV
+TCGA-AA-3814,Right,Ascending colon,Stage IIA,I-II
+TCGA-G4-6302,Right,Cecum,Stage IIA,I-II
+TCGA-G4-6297,Right,Cecum,Stage IV,III-IV
+TCGA-AA-3950,Right,Ascending colon,Stage IIA,I-II
+TCGA-D5-6530,Right,Cecum,Stage I,I-II
+TCGA-AA-3949,Right,Ascending colon,Stage IIIB,III-IV
+TCGA-AA-3930,Right,Ascending colon,Stage IV,III-IV
+TCGA-AD-A5EJ,Right,Cecum,Stage IIA,I-II
+TCGA-A6-5661,Right,Ascending colon,Stage IIA,I-II
+TCGA-CM-5348,Right,Cecum,Stage IIIB,III-IV
+TCGA-CM-5349,Right,Cecum,Stage IIA,I-II
+TCGA-F4-6461,Right,Hepatic flexure of colon,Stage IIIC,III-IV
+TCGA-DM-A28H,Right,Cecum,Stage IIIC,III-IV
+TCGA-DM-A282,Right,Hepatic flexure of colon,Stage IIA,I-II
+TCGA-AY-6386,Right,Cecum,Stage IIIB,III-IV
+TCGA-D5-5537,Right,Ascending colon,"",
+TCGA-NH-A50U,Right,Cecum,Stage IVA,III-IV
+TCGA-G4-6323,Right,Cecum,Stage IA,I-II
+TCGA-D5-6928,Right,Ascending colon,Stage IIA,I-II
+TCGA-AA-3939,Right,Ascending colon,Stage IIA,I-II
+TCGA-QG-A5YW,Right,Cecum,Stage IIIC,III-IV
+TCGA-RU-A8FL,Right,Cecum,Stage IIIB,III-IV
+TCGA-5M-AATE,Right,Ascending colon,Stage IIA,I-II
+TCGA-DM-A28A,Right,Cecum,Stage IIIC,III-IV
+TCGA-DM-A1D9,Right,Cecum,Stage IIA,I-II
+TCGA-AA-A02E,Right,Cecum,Stage IV,III-IV
+TCGA-AA-3956,Right,Cecum,Stage IIA,I-II
+TCGA-CK-6748,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-AA-3511,Left,Sigmoid colon,Stage II,I-II
+TCGA-4T-AA8H,Left,Descending colon,Stage IIA,I-II
+TCGA-A6-A567,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-AA-A01S,Left,Sigmoid colon,Stage III,III-IV
+TCGA-AZ-6601,Left,Sigmoid colon,Stage II,I-II
+TCGA-AZ-5403,Left,Sigmoid colon,Stage II,I-II
+TCGA-T9-A92H,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-AA-3560,Left,Sigmoid colon,Stage IIIC,III-IV
+TCGA-F4-6704,Left,Sigmoid colon,Stage IIIC,III-IV
+TCGA-AZ-6607,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-AA-3494,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-AA-3842,Left,Sigmoid colon,Stage IIIA,III-IV
+TCGA-AA-A01T,Left,Sigmoid colon,Stage III,III-IV
+TCGA-AY-A8YK,Left,Sigmoid colon,Stage IVA,III-IV
+TCGA-F4-6855,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-A6-2674,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-AA-3531,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-F4-6460,Left,Sigmoid colon,Stage IIIB,III-IV
+TCGA-G4-6299,Left,Descending colon,Stage IIIC,III-IV
+TCGA-AA-3662,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-CM-6678,Left,Sigmoid colon,Stage IVA,III-IV
+TCGA-CM-4746,Left,Sigmoid colon,Stage I,I-II
+TCGA-AA-3841,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-AA-3544,Left,Sigmoid colon,Stage I,I-II
+TCGA-AA-3489,Left,Sigmoid colon,Stage II,I-II
+TCGA-CA-5797,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-AA-3526,Left,Sigmoid colon,Stage I,I-II
+TCGA-G4-6309,Left,Sigmoid colon,Stage IIIB,III-IV
+TCGA-AA-3556,Left,Sigmoid colon,Stage I,I-II
+TCGA-AA-3856,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-AA-3854,Left,Sigmoid colon,Stage I,I-II
+TCGA-DM-A28M,Left,Descending colon,Stage IIA,I-II
+TCGA-AA-3979,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-AA-A02H,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-A6-6648,Left,Descending colon,Stage IVA,III-IV
+TCGA-CA-6719,Left,Descending colon,Stage IIA,I-II
+TCGA-DM-A1DB,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-A6-A56B,Left,Sigmoid colon,Stage IIIB,III-IV
+TCGA-AA-3692,Left,Splenic flexure of colon,Stage IV,III-IV
+TCGA-CM-6164,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-AA-3679,Left,Descending colon,Stage IV,III-IV
+TCGA-AZ-4313,Left,Descending colon,Stage I,I-II
+TCGA-AA-3855,Left,Sigmoid colon,Stage I,I-II
+TCGA-AZ-4308,Left,Sigmoid colon,Stage IIIB,III-IV
+TCGA-AA-3812,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-G4-6317,Left,Sigmoid colon,Stage IIIC,III-IV
+TCGA-DM-A1D6,Left,Splenic flexure of colon,Stage IIA,I-II
+TCGA-DM-A28E,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-AA-A004,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-AA-3980,Left,Sigmoid colon,Stage I,I-II
+TCGA-AD-6548,Left,Splenic flexure of colon,Stage I,I-II
+TCGA-CM-6170,Left,Descending colon,Stage I,I-II
+TCGA-AA-A02F,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-A6-6652,Left,Sigmoid colon,Stage IVA,III-IV
+TCGA-AM-5820,Left,Sigmoid colon,Stage IVA,III-IV
+TCGA-G4-6307,Left,Sigmoid colon,Stage IIIB,III-IV
+TCGA-CM-6679,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-F4-6805,Left,Descending colon,Stage IIA,I-II
+TCGA-AA-A01K,Left,Sigmoid colon,Stage IIIC,III-IV
+TCGA-D5-6541,Left,Splenic flexure of colon,Stage IIA,I-II
+TCGA-AY-4071,Left,Sigmoid colon,Stage I,I-II
+TCGA-G4-6303,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-A6-2671,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-G4-6625,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-AA-3972,Left,Sigmoid colon,Stage IV,III-IV
+TCGA-AA-3532,Left,Sigmoid colon,Stage IIA,I-II
+TCGA-AZ-6608,Left,Sigmoid colon,Stage IIIA,III-IV
+TCGA-DM-A1D7,Left,Sigmoid colon,Stage IIA,I-II
