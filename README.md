@@ -11,8 +11,8 @@
 |---|---|---|---|
 | 1주차 | 멀티오믹스와 정밀의료 예측 모델 (이론) | — | — |
 | 2주차 | DNA 변이 → Feature | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cjkim-bio/multiomics-intro-2026/blob/main/notebooks/L2_DNA.ipynb) `notebooks/L2_DNA.ipynb` | `mutation_table.csv` |
-| 3주차 | RNA 발현 → Feature | 준비 중 | `pathway_score_table.csv` |
-| 4주차 | Microbiome → Feature | 준비 중 | `alpha_diversity_table.csv` |
+| 3주차 | RNA 발현 → Feature | 준비 중 | `rna_feature_table.csv` |
+| 4주차 | Microbiome → Feature | 준비 중 | `mgs_feature_table.csv` |
 | 5주차 | 멀티오믹스 통합 & 예측 모델 | 준비 중 | 성능 비교 그래프 |
 
 ### 실행 방법
