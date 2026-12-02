@@ -2,4 +2,10 @@
 .ipynb_checkpoints/
 .Rhistory
 *.Rproj.user/
-mutation_table.csv
+Rplots.pdf
+
+# 노트북 실행 결과물 (저장소 루트에 생기는 것만)
+/mutation_table.csv
+/rna_feature_table.csv
+/mgs_feature_table.csv
+/fusion_results.csv
